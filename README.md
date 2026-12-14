@@ -1,12 +1,12 @@
 Courbes de croissances bactérienne
 
-Objectif
+Objectif:
 Ce projet vise à analyse et à visualiser les courbes de croissance d'une souche bactérienne sous différentes conditions expérimentales, dans une démarche de sciences ouverte et de reproductibilité des résultats.
 
-Description des données
+Description des données:
 DO600, mesure horaire pendant 12 h
 
-Nom
+Nom:
 Benamara Riham
 
 Licence MIT
