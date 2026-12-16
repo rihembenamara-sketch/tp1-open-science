@@ -10,3 +10,6 @@ Nom:
 Benamara Riham
 
 Licence MIT
+
+Méthode:
+le taux de croissance est calculé sur la phase exponentielle.
